@@ -1,4 +1,4 @@
-Hi, I'm Julián, a 7+ years full-stack engineer with 5+ years in crypto based in Buenos Aires.
+Hi, I'm Julián, a full-stack engineer based in Buenos Aires, with 7+ years in software and 5+ in crypto.
 
 Most of my professional work lives in private repositories:
 
